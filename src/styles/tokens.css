@@ -1,0 +1,66 @@
+/**
+ * BrewMate dark-mode design tokens.
+ * Derived from the Figma file's light-mode variables (see /tokens/design-tokens.json).
+ * The Figma file defines no dark variants, so semantic values below are re-derived:
+ * dark surfaces replace light ones, "interactive/primary" (dark brown CTA on light bg)
+ * becomes the brand accent (terracotta CTA on dark bg), and text/border values are
+ * inverted for contrast while keeping the same brand hue family.
+ */
+:root {
+  /* Background */
+  --color-bg-default: #14100e;
+  --color-bg-surface: #1e1815;
+  --color-bg-surface-2: #251e19;
+  --color-bg-nav: #1a1512;
+
+  /* Brand */
+  --color-brand-accent: #e8875a;
+  --color-brand-accent-soft: rgba(232, 135, 90, 0.14);
+
+  /* Interactive */
+  --color-interactive-primary: var(--color-brand-accent);
+  --color-interactive-primary-text: #ffffff;
+  --color-selected-bg: #f5ede3;
+  --color-selected-text: #1a140f;
+
+  /* Text */
+  --color-text-primary: #f5ede3;
+  --color-text-secondary: #cbbdae;
+  --color-text-placeholder: #8a7a6c;
+  --color-text-link: var(--color-brand-accent);
+
+  /* Border */
+  --color-border-strong: #33291f;
+  --color-border-soft: #251e19;
+
+  /* Status / accents */
+  --color-loyalty-gold: #e0bd8a;
+  --color-status-error: #f56565;
+  --color-status-success: #5fbf88;
+  --color-star: #f2b84b;
+
+  /* Spacing */
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+  --spacing-20: 80px;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadow */
+  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.35);
+  --shadow-sheet: 0 -8px 32px rgba(0, 0, 0, 0.45);
+}

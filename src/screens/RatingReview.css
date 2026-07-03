@@ -1,0 +1,219 @@
+.rating-review-screen {
+  padding-left: 0;
+  padding-right: 0;
+  gap: 0;
+}
+
+.rating-review-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-2) var(--spacing-6) var(--spacing-3);
+}
+
+.rating-review-back-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-text-primary);
+}
+
+.rating-review-header__title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--color-text-primary);
+}
+
+.rating-review-header__spacer {
+  width: 44px;
+  height: 44px;
+}
+
+.rating-review-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-8);
+  padding: 0 var(--spacing-6) var(--spacing-10);
+}
+
+.rating-review-order-card {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+  padding: var(--spacing-3);
+  background: var(--color-bg-surface);
+  border-radius: 20px;
+  box-shadow: var(--shadow-card);
+}
+
+.rating-review-order-card__image {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-lg);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.rating-review-order-card__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.rating-review-order-card__name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.rating-review-order-card__id {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+.rating-review-rating-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-6);
+}
+
+.rating-review-stars {
+  display: flex;
+  gap: var(--spacing-3);
+}
+
+.rating-review-star-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  display: flex;
+}
+
+.rating-review-mood {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-3);
+  width: 100%;
+}
+
+.rating-review-mood__label {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  text-align: center;
+}
+
+.rating-review-mood__options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-2);
+  justify-content: center;
+}
+
+.rating-review-mood__pill {
+  padding: 10px var(--spacing-4);
+  border-radius: 20px;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-text-primary);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.rating-review-mood__pill--active {
+  background: var(--color-interactive-primary);
+  border-color: var(--color-interactive-primary);
+  color: var(--color-interactive-primary-text);
+}
+
+.rating-review-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.rating-review-section-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.rating-review-textarea {
+  height: 120px;
+  padding: var(--spacing-4);
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: 20px;
+  color: var(--color-text-primary);
+  font-size: 14px;
+  resize: none;
+}
+
+.rating-review-textarea::placeholder {
+  color: var(--color-text-placeholder);
+}
+
+.rating-review-photos {
+  display: flex;
+  gap: var(--spacing-3);
+}
+
+.rating-review-photo-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius-xl);
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-text-placeholder);
+  flex-shrink: 0;
+}
+
+.rating-review-photo-preview {
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius-xl);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.rating-review-footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.rating-review-submit-btn {
+  height: 56px;
+  background: var(--color-interactive-primary);
+  color: var(--color-interactive-primary-text);
+  border: none;
+  border-radius: 28px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.rating-review-skip-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--color-text-placeholder);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}

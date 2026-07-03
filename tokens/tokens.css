@@ -1,0 +1,53 @@
+/**
+ * Design tokens generated from Figma variables
+ * Source: BrewMate (Claude Code Workshop, 3 Jul 2026)
+ * File key: n0Bg5XX9QjoE9wmDcCE47j
+ */
+:root {
+  /* Color — background */
+  --color-background-default: #fffbf5;
+  --color-background-surface: #ffffff;
+
+  /* Color — brand */
+  --color-brand-accent: #e2725b;
+
+  /* Color — interactive */
+  --color-interactive-primary: #2c1810;
+
+  /* Color — text */
+  --color-text-primary: #2c1810;
+  --color-text-secondary: #6b5e59;
+  --color-text-on-primary: #ffffff;
+  --color-text-link: #e2725b;
+  --color-text-placeholder: #a89b96;
+
+  /* Color — border */
+  --color-border-strong: #d2b48c;
+
+  /* Color — loyalty */
+  --color-loyalty-gold: #d2b48c;
+
+  /* Color — status */
+  --color-status-error: #ef4444;
+
+  /* Spacing scale */
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+  --spacing-20: 80px;
+
+  /* Radius scale */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+}

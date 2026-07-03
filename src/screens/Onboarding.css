@@ -1,0 +1,132 @@
+.onboarding-screen {
+  padding-left: 0;
+  padding-right: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.onboarding-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.onboarding-hero {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-6);
+  min-height: 320px;
+}
+
+.onboarding-hero-image {
+  width: min(320px, 78vw);
+  height: min(320px, 78vw);
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  box-shadow: var(--shadow-card);
+}
+
+.onboarding-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-4);
+  text-align: center;
+  padding: 0 var(--spacing-10);
+  width: 100%;
+}
+
+.onboarding-title {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.onboarding-subtitle {
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.onboarding-footer {
+  width: 100%;
+  padding: 0 var(--spacing-8);
+}
+
+.onboarding-controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-8);
+  width: 100%;
+  padding-bottom: calc(env(safe-area-inset-bottom) + var(--spacing-4));
+}
+
+.onboarding-dots {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.onboarding-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-sm);
+  background: var(--color-loyalty-gold);
+  display: inline-block;
+}
+
+.onboarding-dot-active {
+  width: 24px;
+  background: var(--color-brand-accent);
+}
+
+.onboarding-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.onboarding-skip {
+  background: transparent;
+  border: none;
+  color: var(--color-text-placeholder);
+  font-size: 12px;
+  font-weight: 600;
+  padding: var(--spacing-3);
+}
+
+.onboarding-next {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  height: 56px;
+  padding: 0 var(--spacing-6);
+  background: var(--color-interactive-primary);
+  color: var(--color-interactive-primary-text);
+  border: none;
+  border-radius: var(--radius-full);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.onboarding-get-started {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 56px;
+  padding: 0 var(--spacing-6);
+  background: var(--color-interactive-primary);
+  color: var(--color-interactive-primary-text);
+  border: none;
+  border-radius: var(--radius-full);
+  font-size: 16px;
+  font-weight: 600;
+  width: 100%;
+}
